@@ -9,8 +9,8 @@
 
 ### Drinks 
 
-* Water 
 * Fountain Drinks
+* Water 
 
 ### Combos 
 
