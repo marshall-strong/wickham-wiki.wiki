@@ -4,12 +4,12 @@
 
 ### Entrées 
 
+- Shakeups
 - Kettle Corn
 
 ### Drinks 
 
 - Bottled Water
-- Shakeups
 
 ### Combos 
 
