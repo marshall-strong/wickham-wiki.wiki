@@ -4,6 +4,7 @@
 
 ### Entrées 
 
+- Shakeups 
 - Donuts
 - Funnel Cakes
 - Vanilla Soft Serve
@@ -13,7 +14,6 @@
 - Hot Chocolate 
 - Hot Coffee
 - Apple Cider
-- Shakeups 
 
 ### Combos 
 
