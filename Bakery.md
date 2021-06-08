@@ -4,22 +4,23 @@
 
 ### Entrées 
 
-- Donuts
+* Donuts
+* Shakeups
 
 ### Drinks 
 
-- Hot Chocolate
-- Hot Coffee
-- Shakeup
+* Hot Chocolate
+* Hot Coffee
+
 
 ### Combos 
 
-- no combos
+* no combos
 
 ### Recipes 
 
-- Food Prep
-- Food Service
+* Food Prep
+* Food Service
 
 ### POS Descriptions
 
