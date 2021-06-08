@@ -19,8 +19,8 @@
 
 ### Drinks 
 
-- Drink 1 
-- Drink 2
+- Fountain Soda
+- Water
 
 ### Combos 
 
