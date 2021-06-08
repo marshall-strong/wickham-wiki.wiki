@@ -28,6 +28,7 @@
 
 ## Kitchen Appliances 
 
+- ex 1: Digital Super King Fryer (variants for chicken, fries, cakes?)
 - ex 6: Soft Serve machine (variants?) 
 - ex 7: Slushie machine (variants?)
 
