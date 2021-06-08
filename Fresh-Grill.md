@@ -1,13 +1,21 @@
-# Fresh Grill
-
-# Kitchen Name
+# Fresh Grill Kitchen
 
 ## Food Served 
 
 ### Entrées 
 
-- Entrée 1
-- Entrée 2
+* Hamburger (patty)
+* Cheeseburger (patty + cheese)
+* Barnyard Burger (patty + pulled pork) 
+* Shroom Burger (patty + portobello cap) 
+
+* Portobello Sandwich (portobello)
+
+* Pulled Pork Sandwich ???
+
+* Hand-Breaded Chicken Tenders
+
+* Fries
 
 ### Drinks 
 
@@ -16,8 +24,8 @@
 
 ### Combos 
 
-- Combo 1
-- Combo 2
+  * Entrée + Drink + Fries 
+  * “Kids Meal” (small chicken tenders, Mott’s applesauce, apple juice box)
 
 ### Recipes 
 
@@ -29,14 +37,7 @@
 ## Kitchen Appliances 
 
 - ex 1: Digital Super King Fryer (variants for chicken, fries, cakes?)
-- ex 2: TurboChef Double Batch Rapid Cook Oven
 - ex 3: Pepsi soda fountain
-- ex 4: Donut machine 
-- ex 5: Fudge machine 
-- ex 6: Soft Serve machine (variants?) 
-- ex 7: Slushie machine (variants?)
-- ex 8: Kettle Corn machine 
-- ex 9: Lemonade machine?
 
 ## Kitchen Equipment
 
