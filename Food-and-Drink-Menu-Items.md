@@ -2,11 +2,17 @@
 
 ## Sandwiches
 
-* “hamburger” (patty)
-* “cheeseburger” (patty + cheese)
-* “barnyard burger” (patty + pulled pork) 
-* “shroom burger” (patty + portobello) 
-* “portobello sandwich” (portobello)
+* Hamburger (patty)
+* Cheeseburger (patty + cheese)
+* Barnyard Burger (patty + pulled pork) 
+* Shroom Burger (patty + portobello cap) 
+
+* Portobello Sandwich (portobello)
+
+* Chicken Salad Sandwich
+* Pulled Pork Sandwich
+* Whole Hog Sandwich (pork + bacon + coleslaw)
+* Brisket Sandwich (weekends only)
 
 ## Chicken Tenders
 
