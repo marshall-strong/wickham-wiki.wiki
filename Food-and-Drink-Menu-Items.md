@@ -1,4 +1,4 @@
-# Food
+# Entrées
 
 ## Sandwiches
 
@@ -17,24 +17,29 @@
 * Cheese Pizza
 * Pepperoni Pizza
 
-## Desserts 
-
-* Donuts 
-  * "Summer Donut" - blueberry?
-  * "Fall Donut" - cinnamon sugar? 
-* Funnel Cakes
-  * "Classic" - confectioners sugar
-  * "Donut Style" - cinnamon and sugar
-  * "Summer Funnel" - strawberries and whipped cream
-  * "Fall Funnel" - apple pie filling and whipped cream/ice cream
-* Ice Cream
-  * Vanilla soft serve only, 8 oz dish, no cones
-  * sprinkles?
-
 # Kids Meals
 
 * Fresh Grill Kids Meal (small chicken tenders, Mott’s applesauce, apple juice box)
 * Smokehouse Kids Meal (small mac+cheese, Mott’s applesauce, apple juice box)
+
+# Desserts 
+
+## Donuts 
+
+* "Summer Donut" - blueberry?
+* "Fall Donut" - cinnamon sugar? 
+
+## Funnel Cakes
+
+* "Classic" - confectioners sugar
+* "Donut Style" - cinnamon and sugar
+* "Summer Funnel" - strawberries and whipped cream
+* "Fall Funnel" - apple pie filling and whipped cream/ice cream
+
+## Ice Cream
+
+* Vanilla soft serve only, 8 oz dish, no cones
+* sprinkles?
 
 # Drinks
 
@@ -56,8 +61,3 @@
 * Shakeups 
   * Summer Shakeup
   * Fall Shakeup
-
-
-
-
-
