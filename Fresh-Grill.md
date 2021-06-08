@@ -39,6 +39,7 @@
 
 - ex 1: Digital Super King Fryer (variants for chicken, fries, cakes?)
 - ex 3: Pepsi soda fountain
+- ex: the Grill
 
 ## Kitchen Equipment
 
