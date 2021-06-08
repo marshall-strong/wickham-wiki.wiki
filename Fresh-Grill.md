@@ -4,14 +4,15 @@
 
 ### Entrées 
 
-* Hamburger (patty)
-* Cheeseburger (patty + cheese)
-* Barnyard Burger (patty + pulled pork) 
-* Shroom Burger (patty + portobello cap) 
+* Bun w/ lettuce, tomato, & protein: 
+  * Hamburger (patty)
+  * Cheeseburger (patty + cheese)
+  * Barnyard Burger (patty + pulled pork) 
+  * Shroom Burger (patty + portobello cap) 
 
-* Portobello Sandwich (portobello)
+  * Portobello Sandwich (portobello)
 
-* Pulled Pork Sandwich ???
+  * Pulled Pork Sandwich ???
 
 * Hand-Breaded Chicken Tenders
 
