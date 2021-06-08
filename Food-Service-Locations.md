@@ -1,14 +1,16 @@
 # Food Service Locations
 
-## Bakery (Main Barn)
+## [Bakery (Main Barn)](https://github.com/marshall-strong/wickham-wiki/wiki/Bakery)
 
-## Smokehouse (Main Barn)
+## [Smokehouse (Main Barn)](https://github.com/marshall-strong/wickham-wiki/wiki/Smokehouse)
 
-## Fresh Grill (Food Barn)
+## [Fresh Grill (Food Barn)](https://github.com/marshall-strong/wickham-wiki/wiki/Fresh-Grill)
 
-## Pizza Porch (Food Barn)
+## [Pizza Porch (Food Barn)](https://github.com/marshall-strong/wickham-wiki/wiki/Pizza-Porch)
 
-## Shakes & Cakes (Food Barn)
+## [Shakes & Cakes (Food Barn)](https://github.com/marshall-strong/wickham-wiki/wiki/Shakes-&-Cakes)
 
-## Cornucopia (Corn Barn)
+## [Cornucopia (Corn Barn)](https://github.com/marshall-strong/wickham-wiki/wiki/Cornucopia)
+
+## [Shake Truck](https://github.com/marshall-strong/wickham-wiki/wiki/Shake-Truck)
 
