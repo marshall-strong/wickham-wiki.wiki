@@ -8,8 +8,8 @@
 
 ### Drinks 
 
-- Water
 - Fresh Lemonade
+- Water
 
 ### Combos 
 
