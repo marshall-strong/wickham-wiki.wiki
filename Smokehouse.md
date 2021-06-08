@@ -1,23 +1,23 @@
-# Smokehouse
-
-# Kitchen Name
+# Smokehouse Kitchen
 
 ## Food Served 
 
 ### Entrées 
 
-- Entrée 1
-- Entrée 2
+* Chicken Salad Sandwich
+* Pulled Pork Sandwich 
+* Whole Hog Sandwich
+* Brisket Sandwich
 
 ### Drinks 
 
-- Drink 1 
-- Drink 2
+* Water
+* Fountain drinks
 
 ### Combos 
 
-- Combo 1
-- Combo 2
+* Entrée + Drink + Kettle Chips
+* “Kids Meal” (small mac+cheese, Mott’s applesauce, apple juice box)
 
 ### Recipes 
 
@@ -28,15 +28,8 @@
 
 ## Kitchen Appliances 
 
-- ex 1: Digital Super King Fryer (variants for chicken, fries, cakes?)
-- ex 2: TurboChef Double Batch Rapid Cook Oven
 - ex 3: Pepsi soda fountain
-- ex 4: Donut machine 
-- ex 5: Fudge machine 
-- ex 6: Soft Serve machine (variants?) 
-- ex 7: Slushie machine (variants?)
-- ex 8: Kettle Corn machine 
-- ex 9: Lemonade machine?
+- BFG smoker
 
 ## Kitchen Equipment
 
